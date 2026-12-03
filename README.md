@@ -2,9 +2,9 @@
 
 Proyecto integrador para las materias de **Circuitos Electrónicos** y **Programación Estructurada** (Universidad de Guadalajara — Centro Universitario de Tlajomulco). Consiste en un semáforo vehicular controlado por un **ESP32** programado en **MicroPython** sobre una maqueta física de cruce en "T" con cableado oculto.
 
-## Integrantes y roles
-* **Damián Azael Cholico Cabrera:** Armado físico de la maqueta, cableado oculto, pruebas funcionales, entrega de la maqueta y redacción de documentación/repositorio.
-* **Ricardo Esau De La Rosa Celaya:** Apoyo en la compra/adquisición de materiales del proyecto.
+## Integrantes
+* **Damián Azael Cholico Cabrera:**
+* **Ricardo Esau De La Rosa Celaya:**
 
 ## Descripción del proyecto
 La maqueta simula un cruce vial en "T" construido sobre cartón pintado con pintura acrílica, con calle principal, paso peatonal y vía secundaria con señalización de **ALTO** y prohibición de giro. Un módulo miniatura de semáforo de 4 pines (`GND`, `R`, `Y`, `G`) se ubica en la franja inferior antes del paso peatonal y ejecuta un ciclo continuo con transiciones parpadeantes alimentado por puerto USB.
